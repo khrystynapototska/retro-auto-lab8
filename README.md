@@ -6,3 +6,4 @@ HTML5, Tailwind CSS (CDN), Vanilla JS.
 
 ## Контакти
 Телефон: +380 67 111 22 33
+Перевірка Git GUI
